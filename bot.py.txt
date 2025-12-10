@@ -51,7 +51,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         caption_text = (
             f"🎉 По результатам квиза вам идеально подходит:\n"
             f"<b>{data['service']}</b>\n\n"
-            f"На макете ниже уже рассчитана ваша персональная скидка!\n"
+            f"На картинке ниже уже рассчитана ваша персональная скидка!\n"
             f"Старая цена зачеркнута, новая — по акции.\n\n"
             f"Жмите «Записаться», чтобы закрепить предложение 👇"
         )
@@ -136,4 +136,5 @@ def main():
     application.run_polling(allowed_updates=Update.ALL_TYPES)
 
 if __name__ == '__main__':
+
     main()
